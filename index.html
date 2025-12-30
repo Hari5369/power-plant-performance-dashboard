@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Power Plant Performance Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>⚡ Power Plant Performance Dashboard</h1>
+
+<div class="card">
+    <h3>Generation (MWh)</h3>
+    <p id="generation">--</p>
+</div>
+
+<div class="card">
+    <h3>Plant Load Factor (%)</h3>
+    <p id="plf">--</p>
+</div>
+
+<div class="card">
+    <h3>Fuel Consumption (kg/MWh)</h3>
+    <p id="fuel">--</p>
+</div>
+
+<p id="time"></p>
+
+<div class="chart-card">
+    <h2>Live Generation Trend</h2>
+    <canvas id="genChart"></canvas>
+</div>
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
